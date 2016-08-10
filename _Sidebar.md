@@ -1,4 +1,4 @@
 [[ Home | . ]]  
 - [[ Documentation | Documentation ]]  
-    - [[ Research-Material-Used | Research-Material-Used ]]  
-    - [[ Research-Opportunities | Research-Opportunities ]]   
+    - [[ Research Material Used | Research-Material-Used ]]  
+    - [[ Research Opportunities | Research-Opportunities ]]   
