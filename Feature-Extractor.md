@@ -10,7 +10,7 @@ This class performs several filtrations of returned blobs. You should set *filte
 
   - **By color.** This filter compares the intensity of a binary image at the center of a blob to blobColor. If they differ, the blob is filtered out. Use blobColor = 0 to extract dark blobs and blobColor = 255 to extract light blobs.
   - **By area.** Extracted blobs have an area between minArea (inclusive) and maxArea (exclusive).
-  - **By circularity.** Extracted blobs have circularity (4 * pi * Area)/(perimeter * perimeter) between minCircularity (inclusive) and maxCircularity (exclusive).
+  - **By circularity.** Extracted blobs have circularity ![4 * pi * Area)/(perimeter * perimeter](https://cloud.githubusercontent.com/assets/3451708/22106959/51290c0a-de71-11e6-8848-3e5bdc08516f.png) between minCircularity (inclusive) and maxCircularity (exclusive).
   - **By ratio of the minimum inertia to maximum inertia.** Extracted blobs have this ratio between minInertiaRatio (inclusive) and maxInertiaRatio (exclusive).
   - **By convexity.** Extracted blobs have convexity (area / area of blob convex hull) between minConvexity (inclusive) and maxConvexity (exclusive).
 
